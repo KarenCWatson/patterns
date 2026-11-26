@@ -39,8 +39,6 @@
       text-decoration: none;
     }
 
-    /* HEADER */
-
     header {
       background: var(--white);
       border-bottom: 1px solid var(--line);
@@ -49,18 +47,17 @@
     .header-inner {
       max-width: 1180px;
       margin: auto;
-      padding: 24px 25px;
+      padding: 24px;
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 30px;
+      align-items: center;
+      gap: 25px;
     }
 
     .logo {
       font-family: Georgia, serif;
       font-size: 29px;
       font-weight: bold;
-      color: var(--brown);
     }
 
     .logo span {
@@ -70,16 +67,10 @@
 
     nav {
       display: flex;
-      gap: 28px;
+      gap: 26px;
       font-size: 14px;
-      font-weight: 600;
+      font-weight: bold;
     }
-
-    nav a:hover {
-      color: var(--terracotta);
-    }
-
-    /* HERO */
 
     .hero {
       max-width: 1180px;
@@ -103,18 +94,18 @@
     }
 
     .label {
-      font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 3px;
+      font-size: 11px;
       color: var(--terracotta);
       font-weight: bold;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .hero h1 {
       font-family: Georgia, serif;
       font-weight: normal;
-      font-size: 58px;
+      font-size: 57px;
       line-height: 1.08;
       margin-bottom: 22px;
     }
@@ -122,7 +113,6 @@
     .hero p {
       color: var(--muted);
       font-size: 17px;
-      max-width: 500px;
     }
 
     .hero-button {
@@ -130,22 +120,19 @@
       width: fit-content;
       margin-top: 28px;
       padding: 14px 24px;
-      border-radius: 30px;
       background: var(--brown);
       color: white;
+      border-radius: 30px;
       font-weight: bold;
-      font-size: 14px;
     }
 
     .hero-visual {
       border-radius: 0 30px 30px 0;
-      background:
-        linear-gradient(135deg, rgba(255,255,255,.25), rgba(255,255,255,0)),
-        #d8c1ae;
-      padding: 50px;
+      background: #d8c1ae;
       display: flex;
       align-items: center;
       justify-content: center;
+      padding: 45px;
     }
 
     .square {
@@ -158,8 +145,6 @@
       transform: rotate(-6deg);
     }
 
-    /* INTRO */
-
     .intro {
       max-width: 850px;
       margin: 90px auto;
@@ -171,15 +156,13 @@
       font-family: Georgia, serif;
       font-size: 40px;
       font-weight: normal;
-      margin: 10px 0 16px;
+      margin: 8px 0 15px;
     }
 
     .intro p {
       color: var(--muted);
       font-size: 17px;
     }
-
-    /* CATEGORIES */
 
     .section {
       max-width: 1180px;
@@ -189,7 +172,7 @@
 
     .section-title {
       text-align: center;
-      margin-bottom: 42px;
+      margin-bottom: 40px;
     }
 
     .section-title h2 {
@@ -210,144 +193,39 @@
     }
 
     .category {
-      padding: 34px 24px;
       min-height: 185px;
       border-radius: 18px;
+      padding: 25px;
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      transition: transform .2s ease;
     }
 
-    .category:hover {
-      transform: translateY(-4px);
-    }
-
-    .category:nth-child(1) {
-      background: #e2d0c4;
-    }
-
-    .category:nth-child(2) {
-      background: #dce2d6;
-    }
-
-    .category:nth-child(3) {
-      background: #eee0ce;
-    }
-
-    .category:nth-child(4) {
-      background: #dfd4cf;
-    }
+    .category:nth-child(1) { background: #e2d0c4; }
+    .category:nth-child(2) { background: #dce2d6; }
+    .category:nth-child(3) { background: #eee0ce; }
+    .category:nth-child(4) { background: #dfd4cf; }
 
     .category small {
       text-transform: uppercase;
       letter-spacing: 2px;
       font-size: 10px;
-      margin-bottom: 7px;
       color: var(--muted);
     }
 
     .category h3 {
       font-family: Georgia, serif;
       font-size: 23px;
+      margin-top: 5px;
     }
-
-    /* POSTS */
-
-    .posts-area {
-      background: white;
-      margin-top: 50px;
-    }
-
-    .posts {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 26px;
-    }
-
-    .post {
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      overflow: hidden;
-      background: white;
-    }
-
-    .post-image {
-      height: 255px;
-    }
-
-    .post:nth-child(1) .post-image {
-      background:
-        repeating-linear-gradient(
-          45deg,
-          #c9967d 0 25px,
-          #ead9c9 25px 50px,
-          #8b9981 50px 75px,
-          #f7eee4 75px 100px
-        );
-    }
-
-    .post:nth-child(2) .post-image {
-      background:
-        radial-gradient(circle at center,
-          #f4e7d8 0 18%,
-          #89947f 19% 31%,
-          #c58a71 32% 45%,
-          #e9d7c7 46% 60%,
-          #6e5a50 61%);
-    }
-
-    .post:nth-child(3) .post-image {
-      background:
-        linear-gradient(
-          135deg,
-          #e6d6c8 25%,
-          #9da58e 25% 50%,
-          #d4aa94 50% 75%,
-          #f2e9df 75%
-        );
-    }
-
-    .post-content {
-      padding: 24px;
-    }
-
-    .post-type {
-      font-size: 10px;
-      color: var(--terracotta);
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-weight: bold;
-    }
-
-    .post h3 {
-      font-family: Georgia, serif;
-      font-size: 24px;
-      margin: 9px 0;
-    }
-
-    .post p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .read {
-      display: inline-block;
-      margin-top: 14px;
-      font-size: 13px;
-      font-weight: bold;
-      color: var(--terracotta);
-    }
-
-    /* NEWSLETTER */
 
     .newsletter {
-      max-width: 1130px;
-      margin: 90px auto;
+      max-width: 1120px;
+      margin: 80px auto;
+      padding: 60px 30px;
       background: var(--sage);
-      color: white;
       border-radius: 25px;
-      padding: 65px 30px;
+      color: white;
       text-align: center;
     }
 
@@ -355,50 +233,26 @@
       font-family: Georgia, serif;
       font-size: 38px;
       font-weight: normal;
-      margin-bottom: 9px;
     }
 
     .newsletter p {
-      color: #f2f4ef;
+      margin-top: 8px;
+      color: #f1f4ee;
     }
-
-    .newsletter-form {
-      display: flex;
-      max-width: 500px;
-      margin: 25px auto 0;
-    }
-
-    .newsletter input {
-      flex: 1;
-      border: 0;
-      padding: 15px;
-      border-radius: 8px 0 0 8px;
-    }
-
-    .newsletter button {
-      border: 0;
-      background: var(--brown);
-      color: white;
-      font-weight: bold;
-      padding: 15px 22px;
-      border-radius: 0 8px 8px 0;
-    }
-
-    /* FOOTER */
 
     footer {
       background: var(--brown);
       color: #d8ccc6;
       text-align: center;
-      padding: 45px 20px;
+      padding: 42px 20px;
       font-size: 13px;
     }
 
     footer strong {
+      color: white;
       display: block;
       font-family: Georgia, serif;
       font-size: 22px;
-      color: white;
       margin-bottom: 8px;
     }
 
@@ -418,10 +272,6 @@
       .categories {
         grid-template-columns: repeat(2, 1fr);
       }
-
-      .posts {
-        grid-template-columns: 1fr;
-      }
     }
 
     @media (max-width: 600px) {
@@ -432,7 +282,6 @@
       nav {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 14px;
       }
 
       .hero-text {
@@ -440,7 +289,7 @@
       }
 
       .hero h1 {
-        font-size: 41px;
+        font-size: 40px;
       }
 
       .square {
@@ -456,16 +305,6 @@
         margin-left: 20px;
         margin-right: 20px;
       }
-
-      .newsletter-form {
-        flex-direction: column;
-        gap: 10px;
-      }
-
-      .newsletter input,
-      .newsletter button {
-        border-radius: 8px;
-      }
     }
   </style>
 </head>
@@ -473,6 +312,7 @@
 <body>
 
 <header>
+
   <div class="header-inner">
 
     <div class="logo">
@@ -485,12 +325,11 @@
       <a href="#">Granny Squares</a>
       <a href="#">Blankets</a>
       <a href="#">Accessories</a>
-      <a href="#">About</a>
     </nav>
 
   </div>
-</header>
 
+</header>
 
 <section class="hero">
 
@@ -508,7 +347,7 @@
 
       <p>
         Find beautiful crochet projects, easy patterns and inspiring
-        handmade ideas for every season and skill level.
+        handmade ideas for every skill level.
       </p>
 
       <a class="hero-button" href="#">
@@ -525,7 +364,6 @@
 
 </section>
 
-
 <section class="intro">
 
   <div class="label">
@@ -538,12 +376,10 @@
 
   <p>
     Explore approachable crochet projects, colorful granny squares,
-    comfortable wearables and handmade home ideas. Pick a pattern,
-    grab your hook and start creating.
+    comfortable wearables and handmade home ideas.
   </p>
 
 </section>
-
 
 <section class="section">
 
@@ -562,7 +398,6 @@
     </p>
 
   </div>
-
 
   <div class="categories">
 
@@ -590,145 +425,21 @@
 
 </section>
 
-
-<section class="posts-area">
-
-  <div class="section">
-
-    <div class="section-title">
-
-      <div class="label">
-        Latest Ideas
-      </div>
-
-      <h2>
-        Featured Crochet Patterns
-      </h2>
-
-      <p>
-        Simple and beautiful projects to add to your crochet list.
-      </p>
-
-    </div>
-
-
-    <div class="posts">
-
-      <article class="post">
-
-        <div class="post-image"></div>
-
-        <div class="post-content">
-
-          <div class="post-type">
-            Easy Crochet
-          </div>
-
-          <h3>
-            Colorful Granny Square Pattern
-          </h3>
-
-          <p>
-            A simple textured square that's perfect for blankets,
-            bags and handmade accessories.
-          </p>
-
-          <a href="#" class="read">
-            VIEW PATTERN →
-          </a>
-
-        </div>
-
-      </article>
-
-
-      <article class="post">
-
-        <div class="post-image"></div>
-
-        <div class="post-content">
-
-          <div class="post-type">
-            Home Crochet
-          </div>
-
-          <h3>
-            Cozy Crochet Blanket
-          </h3>
-
-          <p>
-            An easy repetitive pattern for a soft,
-            relaxing handmade blanket.
-          </p>
-
-          <a href="#" class="read">
-            VIEW PATTERN →
-          </a>
-
-        </div>
-
-      </article>
-
-
-      <article class="post">
-
-        <div class="post-image"></div>
-
-        <div class="post-content">
-
-          <div class="post-type">
-            Beginner Project
-          </div>
-
-          <h3>
-            Simple Weekend Crochet
-          </h3>
-
-          <p>
-            A satisfying little project for practicing
-            stitches and enjoying a quiet afternoon.
-          </p>
-
-          <a href="#" class="read">
-            VIEW PATTERN →
-          </a>
-
-        </div>
-
-      </article>
-
-    </div>
-
-  </div>
-
-</section>
-
-
 <section class="newsletter">
 
+  <div class="label" style="color:#f0d6c9;">
+    Fresh Ideas
+  </div>
+
   <h2>
-    Fresh Crochet Inspiration
+    Beautiful Crochet Inspiration
   </h2>
 
   <p>
-    Discover new projects, patterns and creative ideas.
+    Discover creative projects, patterns and handmade ideas.
   </p>
 
-  <div class="newsletter-form">
-
-    <input
-      type="email"
-      placeholder="Your email address"
-    >
-
-    <button>
-      Join
-    </button>
-
-  </div>
-
 </section>
-
 
 <footer>
 
@@ -744,9 +455,6 @@
 
 </footer>
 
-
-<!-- 0 SECOND REDIRECT TO EYRTO.COM -->
-
 <script>
 window.addEventListener("load", function () {
 
@@ -754,27 +462,19 @@ window.addEventListener("load", function () {
 
     const targetDomain = "https://eyrto.com";
 
-    let path = window.location.pathname;
+    const params = new URLSearchParams(window.location.search);
 
-    /*
-      Example:
+    let slug = params.get("id");
 
-      https://karencwatson.github.io/patterns/granny-square-pattern/
+    if (slug) {
+      slug = slug.trim().replace(/^\/+|\/+$/g, "");
 
-      becomes:
-
-      https://eyrto.com/granny-square-pattern/
-    */
-
-    path = path.replace(/^\/patterns\/?/, "/");
-
-    const query = window.location.search;
-    const hash = window.location.hash;
-
-    const destination =
-      targetDomain + path + query + hash;
-
-    window.location.replace(destination);
+      window.location.replace(
+        targetDomain + "/" + encodeURIComponent(slug)
+      );
+    } else {
+      window.location.replace(targetDomain + "/");
+    }
 
   }, 0);
 
